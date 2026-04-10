@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siddhakala Investments</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:'Poppins',sans-serif;
+background:#0b0f1a;
+color:#e6e8ee;
+scroll-behavior:smooth;
+}
+
+.btn{
+padding:14px 30px;
+background:linear-gradient(90deg,#00d4ff,#6a5cff);
+border:none;
+border-radius:30px;
+color:white;
+text-decoration:none;
+font-weight:600;
+display:inline-block;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.whatsapp-btn{
+background:#25D366 !important;
+}
+
+.whatsapp-btn:hover{
+background:#1ebe5d !important;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+width:100%;
+top:0;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(12px);
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo img{height:70px}
+
+.nav-links{display:flex;gap:25px}
+.nav-links a{
+color:#fff;
+text-decoration:none;
+font-size:14px;
+transition:0.3s;
+}
+.nav-links a:hover{color:#00d4ff}
+
+.menu-toggle{display:none;font-size:26px;color:#fff;cursor:pointer}
+
+/* HERO */
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+
+background:linear-gradient(135deg,#0b0f1a,#1a1f35);
+}
+
+header img{
+width:180px;
+margin-bottom:25px;
+filter: drop-shadow(0 0 20px rgba(0,212,255,0.4));
+}
+
+header h1{
+font-size:48px;
+background:linear-gradient(90deg,#00d4ff,#6a5cff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+header h2{
+font-size:25px;
+background:linear-gradient(90deg,#00d4ff,#6a5cff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+header p{
+margin-top:15px;
+opacity:0.8;
+max-width:700px;
+}
+
+/* SECTIONS */
+section{padding:80px 10%}
+h2{
+font-size:32px;
+margin-bottom:30px;
+color:#00d4ff;
+}
+
+/* ANIMATIONS */
+.fade-in{opacity:0;transform:translateY(20px);animation:fadeIn 1s ease forwards}
+@keyframes fadeIn{to{opacity:1;transform:translateY(0)}}
+
+/* GLASS CARD */
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:15px;
+padding:25px;
+margin-bottom:20px;
+backdrop-filter:blur(12px);
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-5px);
+border-color:#00d4ff;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/* CONTACT */
+.contact{
+background:linear-gradient(135deg,#1a1f35,#0b0f1a);
+padding:40px;
+border-radius:15px;
+text-align:center;   /* 👈 this centers all content */
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#05070d;
+color:#aaa;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.menu-toggle{display:block}
+.nav-links{
+flex-direction:column;
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+background:#111;
+max-height:0;
+overflow:hidden;
+transition:0.4s;
+padding:0 20px;
+}
+.nav-links.active{max-height:300px}
+.nav-links a{padding:10px 0}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="logo">
+<img src="logo.png" alt="Siddhakala Logo">
+</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#structure">Structure</a>
+<a href="#operations">Operations</a>
+<a href="#legal">Legal</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<header>
+<img src="logo.png" alt="Logo">
+<h1>Siddhakala Investments</h1>
+<h2>Registered Partnership Firm</h2>
+<p>
+A collaborative investment partnership built on trust, transparency and disciplined financial management,
+designed to create long-term value for all partners.
+</p>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+
+<div class="card">
+<p>
+Siddhakala Investments is a professionally managed partnership enterprise established with the objective of
+creating a structured, transparent and growth-oriented investment ecosystem. The firm operates through a
+collective leadership model where experienced partners contribute to decision-making, financial oversight,
+and operational execution.
+</p>
+</div>
+
+<div class="card">
+<p>
+The organization emphasizes disciplined financial governance, ensuring that all transactions, investments,
+and operational activities are systematically recorded, monitored and evaluated. Regular financial reviews
+are conducted to maintain clarity, accountability and performance alignment across all stakeholders.
+</p>
+</div>
+
+<div class="card">
+<p>
+Our philosophy is rooted in long-term sustainability, risk-aware decision-making and mutual trust among partners.
+The firm aims to provide a stable and scalable framework where each participant benefits from structured growth
+and transparent financial practices.
+</p>
+</div>
+
+</section>
+
+<!-- STRUCTURE -->
+<section id="structure">
+<h2>Partnership Structure</h2>
+
+<div class="grid">
+
+<div class="card">
+<p>
+The firm operates under a multi-partner structure where each partner contributes strategically to the
+overall functioning of the organization.
+</p>
+</div>
+
+<div class="card">
+<p>
+Responsibilities are distributed across financial management, operations and strategic planning,
+ensuring efficiency and balanced governance.
+</p>
+</div>
+
+<div class="card">
+<p>
+New partners were formally inducted into the firm in May 2025, strengthening the operational
+and financial capabilities of the organization.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- OPERATIONS -->
+<section id="operations">
+<h2>Financial Operations</h2>
+
+<div class="card">
+<p>
+Financial management within Siddhakala Investments is conducted through a collaborative framework.
+All inflows, outflows and investment allocations are tracked with precision to ensure full transparency.
+</p>
+</div>
+
+<div class="card">
+<p>
+Profit distribution follows a structured methodology, with settlements conducted on a weekly and
+monthly basis depending on operational activity. This ensures clarity in earnings allocation and
+maintains consistency in financial reporting.
+</p>
+</div>
+
+<div class="card">
+<p>
+The firm adopts a disciplined approach toward capital allocation, focusing on sustainability,
+risk management and consistent performance evaluation.
+</p>
+</div>
+
+</section>
+
+<!-- LEGAL -->
+<section id="legal">
+<h2>Legal & Compliance</h2>
+
+<div class="card">
+<p>
+Siddhakala Investments is a registered partnership firm governed under
+the provisions of the Indian Partnership Act, 1932. The firm maintains full compliance with all
+applicable legal and regulatory requirements.
+</p>
+</div>
+
+<div class="card">
+<p>
+The registered office of the firm is located at:
+<br><br>
+Flat No. 2001, Claremont A,<br>
+Majiwada, Thane,<br>
+Maharashtra, 400601, India.
+</p>
+</div>
+
+<div class="card">
+<p>
+The firm’s structure has been formally updated to include additional partners as of May 2025. 
+All partners have submitted declarations confirming that the information provided is accurate and reflects their true knowledge and belief.
+</p>
+</div>
+
+<div class="card">
+<p>
+All partnership changes, legal submissions and compliance procedures are executed through
+authorized channels and verified in accordance with statutory requirements.
+</p>
+</div>
+
+</section>
+
+<section id="contact" class="fade-in">
+<h2>Contact Us</h2>
+
+<div class="contact">
+
+<p>
+For inquiries related to partnership, financial operations, or business collaboration,
+please reach out via email, WhatsApp or call. Our team ensures timely and professional responses.
+</p>
+
+<br>
+
+<p><b>Address:</b><br>
+2001, Claremont A, Lodha Luxuria,<br>
+Majiwada Road, Thane,<br>
+Maharashtra, 400601, India
+</p>
+
+
+<br>
+
+<p><b>Email:</b><br>
+<a href="mailto:siddhapartner@gmail.com" style="color:#00d4ff; text-decoration:none;">
+siddhapartner@gmail.com
+</a>
+</p>
+
+<br>
+
+<a href="https://wa.me/919699033033" target="_blank" class="btn whatsapp-btn">
+💬 WhatsApp Us
+</a>
+
+<br><br>
+
+<a href="tel:+919699033033" class="btn">
+📞 Call Now
+</a>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Siddhakala Investments | All Rights Reserved</p>
+</footer>
+
+<script>
+function toggleMenu(){
+document.querySelector('.nav-links').classList.toggle('active');
+}
+
+document.querySelectorAll('.nav-links a').forEach(link=>{
+link.addEventListener('click',()=>{
+document.querySelector('.nav-links').classList.remove('active');
+});
+});
+</script>
+
+</body>
+</html>
